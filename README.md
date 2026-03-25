@@ -3,14 +3,14 @@
 Final-year student building a focused portfolio in robotics, AI, computer vision, and probabilistic robotics.
 
 ## Current focus
-- Robot path planning
-- EKF localization and SLAM
-- Object detection for robot perception
+- Combining my mechanical and automotive diagnostics background with robotics and AI
+- Improving my programming and technical problem-solving skills through practical projects
+- Exploring robot perception, path planning, and intelligent diagnostic systems
 
 ## Technical tools
-Python, NumPy, Matplotlib, OpenCV, Git, GitHub, YOLO
+Python for robotics and AI development, with familiarity in C++ and Java, alongside NumPy and Matplotlib for numerical computing and visualisation, OpenCV and YOLO for computer vision and object detection, and Git/GitHub for version control.
 
 ## Featured projects
-- EKF Localization and SLAM
-- Robot Path Planning Benchmarks
-- Robot Perception with YOLO
+- Developing a robotics and AI portfolio focused on perception, planning, and intelligent systems
+- Building projects in lane detection, robot path planning, and probabilistic localization
+- Exploring how engineering problem-solving can be applied to autonomous and vision-based systems
