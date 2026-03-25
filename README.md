@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Sai
 
-<!--
-**sai-vick/sai-vick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year student building a focused portfolio in robotics, AI, computer vision, and probabilistic robotics.
 
-Here are some ideas to get you started:
+## Current focus
+- Robot path planning
+- EKF localization and SLAM
+- Object detection for robot perception
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical tools
+Python, NumPy, Matplotlib, OpenCV, Git, GitHub, YOLO
+
+## Featured projects
+- EKF Localization and SLAM
+- Robot Path Planning Benchmarks
+- Robot Perception with YOLO
